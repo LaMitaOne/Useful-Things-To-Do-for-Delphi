@@ -31,6 +31,7 @@ Quick-to-implement wrappers using simple C interfaces or direct protocols:
 	• Opus: A versatile, royalty-free audio codec optimized for ultra-low-latency voice communication and high-quality music streaming.  
 	• PortAudio: Ultra-flat C audio I/O libraries (Pa_Initialize, Pa_OpenDefaultStream) for cross-platform microphone capture and low-latency audio playback without Windows driver quirks.      
 	• OpenWakeWord (onnxruntime.dll): Open-source, free wake-word detection model (alternative to Porcupine without API keys) that runs continuously on CPU with near-zero load before triggering STT.   
+	• Porcupine: An on-device wake-word engine that listens continuously for custom trigger phrases (like "Hey Computer") using minimal CPU resources.  
 	
 • Hardware & Control:  
     
@@ -43,7 +44,6 @@ Quick-to-implement wrappers using simple C interfaces or direct protocols:
 	• Zstandard / LZ4: Modern compression algorithms offering either extremely fast real-time compression speeds (LZ4) or high compression ratios with fast decompression (Zstd).  
 	• QOI / WebP: Fast image decoders for the "Quite OK Image" format (which decodes effortlessly into raw pixels) and Google's efficient WebP format.  
 	• RNNoise: A lightweight noise suppression library using a recurrent neural network to remove background noise from voice audio in real time.  
-	• Porcupine: An on-device wake-word engine that listens continuously for custom trigger phrases (like "Hey Computer") using minimal CPU resources.  
 	
 • 3D & Graphics:  
 
