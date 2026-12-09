@@ -29,6 +29,8 @@ Quick-to-implement wrappers using simple C interfaces or direct protocols:
 	• EBU R128: A library that measures perceived audio loudness (LUFS) and True-Peak levels according to international broadcasting standards.  
 	• aubio: An audio analysis tool designed to extract musical features like tempo (BPM), beat locations, onsets, and pitch from sound signals.  
 	• Opus: A versatile, royalty-free audio codec optimized for ultra-low-latency voice communication and high-quality music streaming.  
+	• PortAudio: Ultra-flat C audio I/O libraries (Pa_Initialize, Pa_OpenDefaultStream) for cross-platform microphone capture and low-latency audio playback without Windows driver quirks.      
+	• OpenWakeWord (onnxruntime.dll): Open-source, free wake-word detection model (alternative to Porcupine without API keys) that runs continuously on CPU with near-zero load before triggering STT.   
 	
 • Hardware & Control:  
     
@@ -47,6 +49,7 @@ Quick-to-implement wrappers using simple C interfaces or direct protocols:
 
 	• Spout2: A Windows framework that allows applications to share live video frames and GPU textures with each other at zero-copy speed.  
 	• Par Shapes: A single-file C library that procedurally generates 3D geometric meshes like spheres, cylinders, toruses, and parametric surfaces.  
+	• Clipper2: Fast 2D polygon clipping and offsetting library (union, intersection, difference, inflation) via a clean C-API—great for custom UI hit-testing, 2D physics, or procedural vector shapes.    
   
 🟡 2. "1–2 Hour" Candidates (Moderate API Surface)  
   
@@ -56,7 +59,9 @@ Slightly larger integrations offering advanced local AI, database, or communicat
 
 	• Whisper.cpp: A high-performance C/C++ port of OpenAI's Whisper model for offline speech-to-text transcription with GPU acceleration via Vulkan.  
 	• llama.cpp: A popular inference engine that runs Large Language Models (LLMs) locally on consumer CPUs and GPUs without needing cloud APIs.  
-	• ONNX Runtime: A cross-platform inference engine for running pre-trained machine learning models, such as Silero VAD (voice activity detection) or YuNet (face detection). 
+	• ONNX Runtime: A cross-platform inference engine for running pre-trained machine learning models, such as Silero VAD (voice activity detection) or YuNet (face detection).
+	• Silero VAD (onnxruntime.dll): Ultra-fast Voice Activity Detection (< 1 ms per audio chunk, ~2 MB model) to detect speech vs. background noise and enable instant barge-in interruption for TTS.  
+	• Depth Anything (onnxruntime.dll): Generates real-time 2D-to-3D depth maps from any image or webcam frame on CPU/GPU—great for parallax effects or 3D particle projections.  
 	
 • Data & Databases:  
 
