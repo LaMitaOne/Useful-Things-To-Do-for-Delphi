@@ -35,7 +35,6 @@ Quick-to-implement wrappers using simple C interfaces or direct protocols:
 	
 • Hardware & Control:  
     
-	• OpenRGB SDK: A network-based protocol that lets your application control and synchronize RGB lighting across different hardware brands without manufacturer bloatware.  
 	• HIDAPI / libserialport: Lightweight libraries for communicating directly with USB Human Interface Devices (like controllers or custom buttons) and serial COM ports.  
 	
 • Data, Compression & Media:  
