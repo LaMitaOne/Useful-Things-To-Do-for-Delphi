@@ -56,7 +56,6 @@ Slightly larger integrations offering advanced local AI, database, or communicat
 
 • AI & Speech:  
 
-	• Whisper.cpp: A high-performance C/C++ port of OpenAI's Whisper model for offline speech-to-text transcription with GPU acceleration via Vulkan.  
 	• llama.cpp: A popular inference engine that runs Large Language Models (LLMs) locally on consumer CPUs and GPUs without needing cloud APIs.  
 	• ONNX Runtime: A cross-platform inference engine for running pre-trained machine learning models, such as Silero VAD (voice activity detection) or YuNet (face detection).
 	• Silero VAD (onnxruntime.dll): Ultra-fast Voice Activity Detection (< 1 ms per audio chunk, ~2 MB model) to detect speech vs. background noise and enable instant barge-in interruption for TTS.  
