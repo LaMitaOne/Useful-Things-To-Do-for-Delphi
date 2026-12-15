@@ -54,12 +54,6 @@ Quick-to-implement wrappers using simple C interfaces or direct protocols:
   
 Slightly larger integrations offering advanced local AI, database, or communication capabilities:  
 
-• AI & Speech:  
-
-	• llama.cpp: A popular inference engine that runs Large Language Models (LLMs) locally on consumer CPUs and GPUs without needing cloud APIs.  
-	• Silero VAD (onnxruntime.dll): Ultra-fast Voice Activity Detection (< 1 ms per audio chunk, ~2 MB model) to detect speech vs. background noise and enable instant barge-in interruption for TTS.  
-	• Depth Anything (onnxruntime.dll): Generates real-time 2D-to-3D depth maps from any image or webcam frame on CPU/GPU—great for parallax effects or 3D particle projections.  
-	
 • Data & Databases:  
 
 	• DuckDB: An in-process SQL OLAP database designed for blazing-fast analytical queries on large datasets like CSV or Parquet files.  
